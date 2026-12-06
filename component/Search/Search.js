@@ -1,19 +1,19 @@
 import React from "react";
+import { FiSearch } from "react-icons/fi";
+import styles from "./Search.module.css";
 
 const Search = ({ handleSearch }) => {
 	return (
-		<input
-			type='text'
-			placeholder='Search by title'
-			onChange={handleSearch}
-			style={{
-				padding: "10px",
-				border: "1px solid #ccc",
-				borderRadius: "5px",
-				fontSize: "16px",
-				marginBottom: "10px",
-			}}
-		/>
+		<div className={styles.wrapper}>
+			<FiSearch className={styles.icon} aria-hidden='true' />
+			<input
+				className={styles.input}
+				type='text'
+				placeholder='Search articles by title or tag…'
+				onChange={handleSearch}
+				aria-label='Search articles'
+			/>
+		</div>
 	);
 };
 
