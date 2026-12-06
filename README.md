@@ -24,7 +24,7 @@ A responsive article reader and bookmark manager built with **Next.js**, featuri
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   [git clone https://github.com](https://github.com/Hiba-Iqbal/Post-Manager.git)
    cd Post-Manager
    ```
 
