@@ -1,6 +1,9 @@
-# 📰 Post Manager — Next.js Reader & AI Summarizer
+# 📰 Post Manager — AI-Powered Dev Article Reader
 
 A responsive article reader and bookmark manager built with **Next.js**, featuring real-time search, pagination, persistent bookmarks, and **AI-powered TL;DR summaries** powered by Google Gemini.
+
+### 🔗 Live Demo
+**[View Live Application](https://post-manager-indol.vercel.app)**
 
 ---
 
@@ -24,7 +27,7 @@ A responsive article reader and bookmark manager built with **Next.js**, featuri
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com](https://github.com/Hiba-Iqbal/Post-Manager.git
+   git clone https://github.com/Hiba-Iqbal/Post-Manager.git
    cd Post-Manager
    ```
 
