@@ -1,39 +1,46 @@
-To Install and Run In your Pc:
+# 📰 Post Manager — Next.js Reader & AI Summarizer
 
-1-Navigate to Your Project Directory:
-Open a terminal and navigate to the root directory of your Next.js project.
+A responsive article reader and bookmark manager built with **Next.js**, featuring real-time search, pagination, persistent bookmarks, and **AI-powered TL;DR summaries** powered by Google Gemini.
 
-2-Install Dependencies:
-Run the following command to install the required dependencies. Ensure that you have Node.js and npm (Node Package Manager) installed on your machine.
+---
 
-npm install
+### ✨ Key Features
+- **AI Smart TL;DR & Tags:** Generates concise 3-bullet takeaways, topic tags, and estimated reading time using a Next.js API route (`/api/summarize`) integrated with **Google Gemini** (with a deterministic fallback for uninterrupted availability).
+- **Article Browsing & Search:** Fetches tech articles with instant search filtering and clean pagination.
+- **Persistent Bookmarks:** Save and manage favorite articles using **React Context API** backed by `localStorage`.
+- **Responsive UI:** Modular component architecture styled with CSS Modules.
 
-3-Run the Application:
-After the installation is complete, you can start your Next.js application using the following command:
+---
 
-npm run dev
+### 🛠️ Tech Stack
+- **Framework:** Next.js (Pages Router), React.js
+- **State Management:** React Context API + `localStorage`
+- **AI Integration:** Google Gemini API (`gemini-3.5-flash-lite`) via Next.js Serverless API Routes
+- **Styling:** CSS Modules
 
-4-Access Your Application:
-Once the development server is running, open your web browser and go to http://localhost:3000
+---
 
-Application Structure:
+### 🚀 Getting Started
 
-Pages Directory:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd Post-Manager
+   ```
 
-index.js: Main page for post listing with a search feature and pagination.
-[dynamic].js: Dynamic page for post details, where [dynamic] represents the post ID.
-bookmarks.js: Page for displaying bookmarked posts.
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-Components Directory:
+3. **Set up environment variables:**
+   Create a `.env.local` file in the root directory and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
 
-Search.js: Component for the search feature.
-Pagination.js: Component for handling pagination.
-
-Context Directory:
-
-bookmarkContext.js: Context file for managing bookmarked posts.
-
-Layout Directory:
-
-layout/: Folder for layout-related components.
-layout.js: Component for overall layout.
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
